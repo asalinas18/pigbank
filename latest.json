@@ -1,9 +1,18 @@
 {
-  "version": "1.15.1",
-  "build": 34,
-  "apkUrl": "https://github.com/asalinas18/pigbank/releases/download/v1.15.1/pigbank.apk",
-  "notes": "Restaurar respaldo ahora te deja elegir: sumar lo que falta (lo que ya cargaste y tus saldos quedan igual) o reemplazar todo\nPréstamos: elegís entre la moneda principal y las monedas que tenés en tus cuentas",
+  "version": "1.15.2",
+  "build": 35,
+  "apkUrl": "https://github.com/asalinas18/pigbank/releases/download/v1.15.2/pigbank.apk",
+  "notes": "• Teclado de montos más rápido: cada número se registra apenas lo tocás, aunque escribas rápido\n• Lo que tengo cerca funciona con tu ubicación aproximada, y si no la encuentra al momento usa la última conocida",
   "changelog": [
+    {
+      "version": "1.15.2",
+      "build": 35,
+      "fecha": "2026-12-06",
+      "novedades": [
+        "Teclado de montos más rápido: cada número se registra apenas lo tocás, aunque escribas rápido",
+        "Lo que tengo cerca funciona con tu ubicación aproximada, y si no la encuentra al momento usa la última conocida"
+      ]
+    },
     {
       "version": "1.15.1",
       "build": 34,
