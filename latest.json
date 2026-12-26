@@ -1,9 +1,21 @@
 {
-  "version": "1.15.2",
-  "build": 35,
-  "apkUrl": "https://github.com/asalinas18/pigbank/releases/download/v1.15.2/pigbank.apk",
-  "notes": "• Teclado de montos más rápido: cada número se registra apenas lo tocás, aunque escribas rápido\n• Lo que tengo cerca funciona con tu ubicación aproximada, y si no la encuentra al momento usa la última conocida",
+  "version": "1.16.0",
+  "build": 36,
+  "apkUrl": "https://github.com/asalinas18/pigbank/releases/download/v1.16.0/pigbank.apk",
+  "notes": "• Diseño nuevo en toda la app: encabezados con degradé, tarjetas de color y un chanchito nuevo, siempre con el color que elegiste\n• Crear y editar es más claro: cuentas, categorías, presupuestos, cuotas, metas y todo lo demás muestran un resumen en vivo mientras escribís\n• Detalle del movimiento y selector de categorías renovados\n• Widget del inicio con el color de tu app y el chanchito\n• El ojito también oculta los montos en Estadísticas y Metas",
   "changelog": [
+    {
+      "version": "1.16.0",
+      "build": 36,
+      "fecha": "2026-12-26",
+      "novedades": [
+        "Diseño nuevo en toda la app: encabezados con degradé, tarjetas de color y un chanchito nuevo, siempre con el color que elegiste",
+        "Crear y editar es más claro: cuentas, categorías, presupuestos, cuotas, metas y todo lo demás muestran un resumen en vivo mientras escribís",
+        "Detalle del movimiento y selector de categorías renovados",
+        "Widget del inicio con el color de tu app y el chanchito",
+        "El ojito también oculta los montos en Estadísticas y Metas"
+      ]
+    },
     {
       "version": "1.15.2",
       "build": 35,
