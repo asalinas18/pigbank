@@ -1,9 +1,21 @@
 {
-  "version": "1.16.0",
-  "build": 36,
-  "apkUrl": "https://github.com/asalinas18/pigbank/releases/download/v1.16.0/pigbank.apk",
-  "notes": "• Diseño nuevo en toda la app: encabezados con degradé, tarjetas de color y un chanchito nuevo, siempre con el color que elegiste\n• Crear y editar es más claro: cuentas, categorías, presupuestos, cuotas, metas y todo lo demás muestran un resumen en vivo mientras escribís\n• Detalle del movimiento y selector de categorías renovados\n• Widget del inicio con el color de tu app y el chanchito\n• El ojito también oculta los montos en Estadísticas y Metas",
+  "version": "1.16.1",
+  "build": 37,
+  "apkUrl": "https://github.com/asalinas18/pigbank/releases/download/v1.16.1/pigbank.apk",
+  "notes": "• Colores más suaves, con dos intensidades para elegir en Configuración: Suave o Sobrio\n• Seis tonos pastel nuevos: lavanda, menta, salvia, cielo, durazno y rosa palo\n• Tarjeta de patrimonio: elegí cualquier color; los encabezados siguen el color de la app\n• PIN más ágil: cada número se registra apenas lo tocás, y para desactivarlo se pide el PIN\n• Bienvenida, pantalla del PIN y chanchito del inicio con diseño nuevo",
   "changelog": [
+    {
+      "version": "1.16.1",
+      "build": 37,
+      "fecha": "2026-12-26",
+      "novedades": [
+        "Colores más suaves, con dos intensidades para elegir en Configuración: Suave o Sobrio",
+        "Seis tonos pastel nuevos: lavanda, menta, salvia, cielo, durazno y rosa palo",
+        "Tarjeta de patrimonio: elegí cualquier color; los encabezados siguen el color de la app",
+        "PIN más ágil: cada número se registra apenas lo tocás, y para desactivarlo se pide el PIN",
+        "Bienvenida, pantalla del PIN y chanchito del inicio con diseño nuevo"
+      ]
+    },
     {
       "version": "1.16.0",
       "build": 36,
